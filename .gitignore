@@ -1,0 +1,12 @@
+node_modules/
+.next/
+.env*
+!.env.example
+*.tsbuildinfo
+
+# Local project references and temporary files; not needed to run the app
+/sources/
+/Prompt for Trolley Monitoring Project.txt
+/Prompt for Shot Blasting Trolley Project Application.docx
+/~$*
+*.tmp
